@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="text">#FFFFFF</color>
+    <color name="card">#1E1E1E</color>
+    <color name="primary">#4D7CFF</color>
+    <color name="bgButton">#0027FF</color>
+    <color name="register_login">#0093FF</color>
+
+    <color name="map_type">#FF000000</color>
+    <color name="map_icon">#FFFFFFFF</color>
+
+    <color name="compass_north">#F44336</color>
+    <color name="compass_ring">#E0E0E0</color>
+    <color name="compass_south">#B0BEC5</color>
+    <color name="compass_center">#E0E0E0</color>
+</resources>

@@ -1,0 +1,106 @@
+<!-- res/values-ja/strings.xml -->
+<resources>
+    <!-- Common -->
+    <string name="app_name" translatable="false">Diceritain</string>
+    <string name="image_story">ストーリー画像</string>
+    <string name="name_story">タイトル</string>
+    <string name="empty_story_widget">ストーリーがありません</string>
+
+    <!-- AuthActivity -->
+    <string name="signup">登録</string>
+    <string name="login">ログイン</string>
+    <string name="email">メール</string>
+    <string name="password">パスワード</string>
+    <string name="name">名前</string>
+    <string name="name_blank">名前は必須です。</string>
+    <string name="email_blank">メールは必須です。</string>
+    <string name="password_blank">パスワードは必須です。</string>
+    <string name="email_valid">メール形式が不正です。</string>
+    <string name="check_input_again">入力内容を確認してください。</string>
+
+    <!-- LoginActivity -->
+    <string name="login_success_message">%1$s でログインしました。</string>
+    <string name="error_wrong_credentials">メールまたはパスワードが違います。</string>
+    <string name="login_failed">エラーが発生しました。ネット接続を確認してください。</string>
+    <string name="havent_account">未登録？</string>
+    <string name="message_login_page">先に入力してください。</string>
+    <string name="title_login_page">共有を始めよう</string>
+    <string name="logging_you_in">ログイン中…</string>
+
+    <!-- RegisterActivity -->
+    <string name="success_title">完了</string>
+    <string name="register_success_message">アカウント %1$s を作成しました。ログインして開始。</string>
+    <string name="already_taken">このメールは使用中です。</string>
+    <string name="next">次へ</string>
+    <string name="title_register_page">情報入力</string>
+    <string name="have_account">登録済み？</string>
+    <string name="creating_account">アカウント作成中…</string>
+
+    <!-- StoryActivity -->
+    <string name="title_home">一覧</string>
+
+    <!-- DetailActivity -->
+    <string name="invalid_id">無効なIDです。</string>
+    <string name="title_detail">詳細</string>
+    <string name="description_story">説明</string>
+
+    <!-- AddStoryActivity -->
+    <string name="empty_image_warning">先に画像をアップしてください。</string>
+    <string name="no_media">メディア未選択</string>
+    <string name="hint">ここに書いてください…</string>
+    <string name="camera">カメラ</string>
+    <string name="gallery">ギャラリー</string>
+    <string name="upload">アップロード</string>
+    <string name="upload_failed">アップロード失敗</string>
+    <string name="uploading_ellipsis">アップ中…</string>
+    <string name="title_add_story">投稿</string>
+    <string name="title_permission_camera">カメラ権限が必要</string>
+    <string name="message_permission_camera">写真撮影にカメラ権限が必要です。</string>
+    <string name="message_permission_camera_settings">設定でカメラ権限を有効にしてください。</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="cancel">キャンセル</string>
+    <string name="success_add_story">投稿しました！</string>
+
+    <!-- SettingsActivity -->
+    <string name="dark_mode">ダークモード</string>
+    <string name="logout">ログオフ</string>
+    <string name="account">アカウント</string>
+    <string name="view">表示</string>
+    <string name="change_language">言語変更</string>
+    <string name="current_language">%1$s</string>
+    <string name="image_change_language">言語変更画像</string>
+    <string name="title_settings">設定</string>
+    <string name="choose_language">言語選択</string>
+    <string name="developer_info">開発者情報</string>
+    <string name="open_source_licenses">オープンソースライセンス</string>
+    <string name="about">情報</string>
+    <string name="app_version">バージョン %1$s</string>
+
+    <!-- Password validator -->
+    <string name="password_error_too_short">%1$d文字以上。</string>
+    <string name="password_error_too_long">%1$d文字以下。</string>
+    <string name="password_error_missing_upper">大文字を1文字以上。</string>
+    <string name="password_error_missing_lower">小文字を1文字以上。</string>
+    <string name="password_error_missing_digit">数字を1文字以上。</string>
+    <string name="password_error_missing_symbol">記号を1文字以上。</string>
+    <string name="password_error_has_whitespace">空白不可。</string>
+    <string name="password_error_generic">条件を満たしていません。</string>
+
+    <string name="description_required">説明は必須です。</string>
+
+    <string name="title_maps">地図</string>
+    <string name="change_map_type">地図タイプ変更</string>
+    <string name="map_type">地図タイプ</string>
+    <string name="satellite_map_type">衛星</string>
+    <string name="terrain_map_type">地形</string>
+    <string name="default_map_type">標準</string>
+    <string name="compass">コンパス</string>
+    <string name="zoom_in">拡大</string>
+    <string name="zoom_out">縮小</string>
+    <string name="share_your_location">位置を共有</string>
+    <string name="location_found">位置を取得しました！</string>
+    <string name="location_not_found">位置が見つかりません。GPSをオンにしてください。</string>
+    <string name="location_permission_denied">位置権限が拒否され、機能は使えません。</string>
+    <string name="location_placeholder">ソウル特別市</string>
+    <string name="back">戻る</string>
+</resources>

@@ -1,0 +1,106 @@
+<!-- res/values-ko/strings.xml -->
+<resources>
+    <!-- Common -->
+    <string name="app_name" translatable="false">Diceritain</string>
+    <string name="image_story">스토리 이미지</string>
+    <string name="name_story">스토리 제목</string>
+    <string name="empty_story_widget">스토리가 없습니다</string>
+
+    <!-- AuthActivity -->
+    <string name="signup">회원가입</string>
+    <string name="login">로그인</string>
+    <string name="email">이메일</string>
+    <string name="password">비밀번호</string>
+    <string name="name">이름</string>
+    <string name="name_blank">이름을 비워둘 수 없습니다.</string>
+    <string name="email_blank">이메일을 비워둘 수 없습니다.</string>
+    <string name="password_blank">비밀번호를 비워둘 수 없습니다.</string>
+    <string name="email_valid">이메일 형식이 올바르지 않습니다.</string>
+    <string name="check_input_again">입력하신 정보를 다시 확인해 주세요.</string>
+
+    <!-- LoginActivity -->
+    <string name="login_success_message">%1$s(으)로 성공적으로 로그인했습니다!</string>
+    <string name="error_wrong_credentials">이메일 또는 비밀번호가 올바르지 않습니다. 다시 시도해 주세요.</string>
+    <string name="login_failed">오류가 발생했습니다. 인터넷 연결을 확인해 주세요.</string>
+    <string name="havent_account">계정이 없으신가요?</string>
+    <string name="message_login_page">먼저 정보를 입력해 주세요</string>
+    <string name="title_login_page">이야기를 공유할 준비되셨나요?</string>
+    <string name="logging_you_in">로그인 중…</string>
+
+    <!-- RegisterActivity -->
+    <string name="success_title">아싸!</string>
+    <string name="register_success_message">%1$s 계정이 생성되었습니다. 로그인하여 이야기를 시작해 보세요!</string>
+    <string name="already_taken">이미 사용 중인 이메일입니다!</string>
+    <string name="next">다음</string>
+    <string name="title_register_page">아래에 정보를 입력해 주세요</string>
+    <string name="have_account">이미 계정이 있으신가요?</string>
+    <string name="creating_account">계정을 생성하는 중…</string>
+
+    <!-- StoryActivity -->
+    <string name="title_home">스토리 목록</string>
+
+    <!-- DetailActivity -->
+    <string name="invalid_id">유효하지 않은 스토리 ID입니다</string>
+    <string name="title_detail">스토리 상세</string>
+    <string name="description_story">스토리 설명</string>
+
+    <!-- AddStoryActivity -->
+    <string name="empty_image_warning">먼저 이미지 파일을 업로드해 주세요.</string>
+    <string name="no_media">선택된 미디어가 없습니다</string>
+    <string name="hint">여기에 당신의 이야기를 작성하세요…</string>
+    <string name="camera">카메라</string>
+    <string name="gallery">갤러리</string>
+    <string name="upload">공유</string>
+    <string name="upload_failed">업로드 실패</string>
+    <string name="uploading_ellipsis">업로드 중…</string>
+    <string name="title_add_story">스토리 만들기</string>
+    <string name="title_permission_camera">카메라 권한이 필요합니다</string>
+    <string name="message_permission_camera">사진을 촬영하려면 이 앱에 카메라 접근 권한이 필요합니다.</string>
+    <string name="message_permission_camera_settings">앱 설정에서 카메라 권한을 직접 활성화해 주세요.</string>
+    <string name="open_settings">설정 열기</string>
+    <string name="cancel">취소</string>
+    <string name="success_add_story">새 스토리를 성공적으로 만들었습니다!</string>
+
+    <!-- SettingsActivity -->
+    <string name="dark_mode">다크 모드</string>
+    <string name="logout">로그아웃</string>
+    <string name="account">계정</string>
+    <string name="view">화면</string>
+    <string name="change_language">언어 변경</string>
+    <string name="current_language">%1$s</string>
+    <string name="image_change_language">언어 변경 이미지</string>
+    <string name="title_settings">설정</string>
+    <string name="choose_language">언어 선택</string>
+    <string name="developer_info">개발자 정보</string>
+    <string name="open_source_licenses">오픈소스 라이선스</string>
+    <string name="about">소개</string>
+    <string name="app_version">버전 %1$s</string>
+
+    <!-- Password validator -->
+    <string name="password_error_too_short">%1$d자 이상이어야 합니다.</string>
+    <string name="password_error_too_long">%1$d자 이하여야 합니다.</string>
+    <string name="password_error_missing_upper">대문자가 최소 한 글자 포함되어야 합니다.</string>
+    <string name="password_error_missing_lower">소문자가 최소 한 글자 포함되어야 합니다.</string>
+    <string name="password_error_missing_digit">숫자가 최소 한 개 포함되어야 합니다.</string>
+    <string name="password_error_missing_symbol">기호가 최소 한 개 포함되어야 합니다.</string>
+    <string name="password_error_has_whitespace">공백을 포함할 수 없습니다.</string>
+    <string name="password_error_generic">비밀번호가 요구되는 기준을 충족하지 않습니다.</string>
+
+    <string name="description_required">설명을 입력해 주세요.</string>
+
+    <string name="title_maps">지도</string>
+    <string name="change_map_type">지도 유형 변경</string>
+    <string name="map_type">지도 유형</string>
+    <string name="satellite_map_type">위성</string>
+    <string name="terrain_map_type">지형</string>
+    <string name="default_map_type">기본</string>
+    <string name="compass">나침반</string>
+    <string name="zoom_in">확대</string>
+    <string name="zoom_out">축소</string>
+    <string name="share_your_location">내 위치 공유</string>
+    <string name="location_found">위치를 찾았습니다!</string>
+    <string name="location_not_found">위치를 찾을 수 없습니다. GPS가 켜져 있는지 확인하세요.</string>
+    <string name="location_permission_denied">위치 권한이 거부되어 위치 기능을 사용할 수 없습니다.</string>
+    <string name="location_placeholder">서울특별시</string>
+    <string name="back">뒤로</string>
+</resources>

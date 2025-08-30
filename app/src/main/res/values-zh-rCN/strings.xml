@@ -1,0 +1,106 @@
+<!-- res/values-zh-rCN/strings.xml (Simplified Chinese - Mandarin) -->
+<resources>
+    <!-- Common -->
+    <string name="app_name" translatable="false">Diceritain</string>
+    <string name="image_story">故事图片</string>
+    <string name="name_story">故事标题</string>
+    <string name="empty_story_widget">暂无故事</string>
+
+    <!-- AuthActivity -->
+    <string name="signup">注册</string>
+    <string name="login">登录</string>
+    <string name="email">电子邮件</string>
+    <string name="password">密码</string>
+    <string name="name">姓名</string>
+    <string name="name_blank">姓名不能为空。</string>
+    <string name="email_blank">电子邮件不能为空。</string>
+    <string name="password_blank">密码不能为空。</string>
+    <string name="email_valid">电子邮件格式无效。</string>
+    <string name="check_input_again">请再次检查您输入的数据。</string>
+
+    <!-- LoginActivity -->
+    <string name="login_success_message">您已成功以 %1$s 身份登录！</string>
+    <string name="error_wrong_credentials">电子邮件或密码不正确。请重试。</string>
+    <string name="login_failed">发生错误。请检查您的网络连接。</string>
+    <string name="havent_account">还没有账户？</string>
+    <string name="message_login_page">请先输入您的资料</string>
+    <string name="title_login_page">准备好分享您的故事了吗？</string>
+    <string name="logging_you_in">正在为您登录…</string>
+
+    <!-- RegisterActivity -->
+    <string name="success_title">太棒了！</string>
+    <string name="register_success_message">您的账户 %1$s 已创建。登录并开始您的故事吧！</string>
+    <string name="already_taken">该电子邮件已被使用！</string>
+    <string name="next">下一步</string>
+    <string name="title_register_page">请在下方填写您的信息</string>
+    <string name="have_account">已有账户？</string>
+    <string name="creating_account">正在创建您的账户…</string>
+
+    <!-- StoryActivity -->
+    <string name="title_home">故事列表</string>
+
+    <!-- DetailActivity -->
+    <string name="invalid_id">无效的故事 ID</string>
+    <string name="title_detail">故事详情</string>
+    <string name="description_story">故事描述</string>
+
+    <!-- AddStoryActivity -->
+    <string name="empty_image_warning">请先上传图片文件。</string>
+    <string name="no_media">未选择媒体</string>
+    <string name="hint">在此编写您的故事…</string>
+    <string name="camera">相机</string>
+    <string name="gallery">相册</string>
+    <string name="upload">上传</string>
+    <string name="upload_failed">上传失败</string>
+    <string name="uploading_ellipsis">上传中…</string>
+    <string name="title_add_story">创建故事</string>
+    <string name="title_permission_camera">需要相机权限</string>
+    <string name="message_permission_camera">此应用需要相机权限以拍摄照片。</string>
+    <string name="message_permission_camera_settings">请在应用设置中手动启用相机权限。</string>
+    <string name="open_settings">打开设置</string>
+    <string name="cancel">取消</string>
+    <string name="success_add_story">成功创建新故事！</string>
+
+    <!-- SettingsActivity -->
+    <string name="dark_mode">深色模式</string>
+    <string name="logout">退出登录</string>
+    <string name="account">账户</string>
+    <string name="view">显示</string>
+    <string name="change_language">更改语言</string>
+    <string name="current_language">%1$s</string>
+    <string name="image_change_language">更改语言图片</string>
+    <string name="title_settings">设置</string>
+    <string name="choose_language">选择语言</string>
+    <string name="developer_info">开发者信息</string>
+    <string name="open_source_licenses">开源许可</string>
+    <string name="about">关于</string>
+    <string name="app_version">版本 %1$s</string>
+
+    <!-- Password validator -->
+    <string name="password_error_too_short">至少需要 %1$d 个字符。</string>
+    <string name="password_error_too_long">最多 %1$d 个字符。</string>
+    <string name="password_error_missing_upper">至少包含一个大写字母。</string>
+    <string name="password_error_missing_lower">至少包含一个小写字母。</string>
+    <string name="password_error_missing_digit">至少包含一个数字。</string>
+    <string name="password_error_missing_symbol">至少包含一个符号。</string>
+    <string name="password_error_has_whitespace">不能包含空格。</string>
+    <string name="password_error_generic">密码不符合要求。</string>
+
+    <string name="description_required">请输入描述。</string>
+
+    <string name="title_maps">地图</string>
+    <string name="change_map_type">切换地图类型</string>
+    <string name="map_type">地图类型</string>
+    <string name="satellite_map_type">卫星</string>
+    <string name="terrain_map_type">地形</string>
+    <string name="default_map_type">默认</string>
+    <string name="compass">指南针</string>
+    <string name="zoom_in">放大</string>
+    <string name="zoom_out">缩小</string>
+    <string name="share_your_location">共享位置</string>
+    <string name="location_found">已获取位置！</string>
+    <string name="location_not_found">未找到位置。请确认已打开GPS。</string>
+    <string name="location_permission_denied">位置权限被拒，无法使用相关功能。</string>
+    <string name="location_placeholder">首爾特別市</string>
+    <string name="back">返回</string>
+</resources>

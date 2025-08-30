@@ -1,0 +1,106 @@
+<!-- res/values-id/strings.xml -->
+<resources>
+    <!-- Common -->
+    <string name="app_name" translatable="false">Diceritain</string>
+    <string name="image_story">Gambar Cerita</string>
+    <string name="name_story">Judul Cerita</string>
+    <string name="empty_story_widget">Tidak ada cerita</string>
+
+    <!-- AuthActivity -->
+    <string name="signup">Daftar</string>
+    <string name="login">Masuk</string>
+    <string name="email">Email</string>
+    <string name="password">Kata Sandi</string>
+    <string name="name">Nama</string>
+    <string name="name_blank">Nama tidak boleh kosong</string>
+    <string name="email_blank">Email tidak boleh kosong</string>
+    <string name="password_blank">Kata sandi tidak boleh kosong</string>
+    <string name="email_valid">Format email tidak valid</string>
+    <string name="check_input_again">Silakan periksa kembali data yang Anda masukkan.</string>
+
+    <!-- LoginActivity -->
+    <string name="login_success_message">Anda berhasil masuk sebagai %1$s!</string>
+    <string name="error_wrong_credentials">Email atau kata sandi salah. Silakan coba lagi.</string>
+    <string name="login_failed">Terjadi kesalahan. Periksa koneksi internet Anda.</string>
+    <string name="havent_account">Belum punya akun?</string>
+    <string name="message_login_page">Silakan masukkan data Anda terlebih dahulu</string>
+    <string name="title_login_page">Siap berbagi cerita?</string>
+    <string name="logging_you_in">Sedang masuk…</string>
+
+    <!-- RegisterActivity -->
+    <string name="success_title">Yeay!</string>
+    <string name="register_success_message">Akun %1$s telah dibuat. Masuk dan mulai cerita Anda!</string>
+    <string name="already_taken">Email sudah digunakan!</string>
+    <string name="next">Berikutnya</string>
+    <string name="title_register_page">Isi data Anda di bawah ini</string>
+    <string name="have_account">Sudah punya akun?</string>
+    <string name="creating_account">Sedang membuat akun Anda…</string>
+
+    <!-- StoryActivity -->
+    <string name="title_home">Daftar Cerita</string>
+
+    <!-- DetailActivity -->
+    <string name="invalid_id">ID cerita tidak valid</string>
+    <string name="title_detail">Detail Cerita</string>
+    <string name="description_story">Deskripsi Cerita</string>
+
+    <!-- AddStoryActivity -->
+    <string name="empty_image_warning">Harap unggah file gambar terlebih dahulu.</string>
+    <string name="no_media">Tidak ada media yang dipilih</string>
+    <string name="hint">Tulis cerita Anda di sini…</string>
+    <string name="camera">Kamera</string>
+    <string name="gallery">Galeri</string>
+    <string name="upload">Bagikan</string>
+    <string name="upload_failed">Gagal mengunggah</string>
+    <string name="uploading_ellipsis">Mengunggah…</string>
+    <string name="title_add_story">Buat Cerita</string>
+    <string name="title_permission_camera">Izin Kamera Diperlukan</string>
+    <string name="message_permission_camera">Aplikasi ini memerlukan akses kamera untuk mengambil foto.</string>
+    <string name="message_permission_camera_settings">Harap aktifkan izin kamera secara manual di pengaturan aplikasi.</string>
+    <string name="open_settings">Buka Pengaturan</string>
+    <string name="cancel">Batal</string>
+    <string name="success_add_story">Berhasil membuat cerita baru!</string>
+
+    <!-- SettingsActivity -->
+    <string name="dark_mode">Mode Gelap</string>
+    <string name="logout">Keluar</string>
+    <string name="account">Akun</string>
+    <string name="view">Tampilan</string>
+    <string name="change_language">Ganti Bahasa</string>
+    <string name="current_language">%1$s</string>
+    <string name="image_change_language">Gambar Ganti Bahasa</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="choose_language">Pilih Bahasa</string>
+    <string name="developer_info">Info Pengembang</string>
+    <string name="open_source_licenses">Lisensi Sumber Terbuka</string>
+    <string name="about">Tentang</string>
+    <string name="app_version">Versi %1$s</string>
+
+    <!-- Password validator -->
+    <string name="password_error_too_short">Harus minimal %1$d karakter.</string>
+    <string name="password_error_too_long">Harus maksimal %1$d karakter.</string>
+    <string name="password_error_missing_upper">Harus mengandung setidaknya satu huruf kapital.</string>
+    <string name="password_error_missing_lower">Harus mengandung setidaknya satu huruf kecil.</string>
+    <string name="password_error_missing_digit">Harus mengandung setidaknya satu angka.</string>
+    <string name="password_error_missing_symbol">Harus mengandung setidaknya satu simbol.</string>
+    <string name="password_error_has_whitespace">Tidak boleh mengandung spasi.</string>
+    <string name="password_error_generic">Kata sandi tidak memenuhi kriteria yang diperlukan.</string>
+
+    <string name="description_required">Harap masukkan deskripsi.</string>
+
+    <string name="title_maps">Peta</string>
+    <string name="change_map_type">Ubah Jenis Peta</string>
+    <string name="map_type">Jenis peta</string>
+    <string name="satellite_map_type">Satelit</string>
+    <string name="terrain_map_type">Medan</string>
+    <string name="default_map_type">Bawaan</string>
+    <string name="compass">Kompas</string>
+    <string name="zoom_in">Perbesar</string>
+    <string name="zoom_out">Perkecil</string>
+    <string name="share_your_location">Bagikan Lokasi Anda</string>
+    <string name="location_found">Lokasi berhasil ditemukan!</string>
+    <string name="location_not_found">Lokasi tidak ditemukan. Pastikan GPS Anda aktif.</string>
+    <string name="location_permission_denied">Izin lokasi ditolak, fitur lokasi tidak dapat digunakan.</string>
+    <string name="location_placeholder">Seoul, Korea Selatan</string>
+    <string name="back">Kembali</string>
+</resources>
