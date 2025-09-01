@@ -57,6 +57,9 @@
     <string name="title_permission_camera">Izin Kamera Diperlukan</string>
     <string name="message_permission_camera">Aplikasi ini memerlukan akses kamera untuk mengambil foto.</string>
     <string name="message_permission_camera_settings">Harap aktifkan izin kamera secara manual di pengaturan aplikasi.</string>
+    <string name="title_permission_location">Izin Lokasi Diperlukan</string>
+    <string name="message_permission_location">Aplikasi ini memerlukan akses lokasi untuk berbagi lokasi Anda.</string>
+    <string name="message_permission_location_settings">Harap aktifkan izin lokasi secara manual di pengaturan aplikasi.</string>
     <string name="open_settings">Buka Pengaturan</string>
     <string name="cancel">Batal</string>
     <string name="success_add_story">Berhasil membuat cerita baru!</string>

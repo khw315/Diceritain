@@ -57,6 +57,9 @@
     <string name="title_permission_camera">需要相机权限</string>
     <string name="message_permission_camera">此应用需要相机权限以拍摄照片。</string>
     <string name="message_permission_camera_settings">请在应用设置中手动启用相机权限。</string>
+    <string name="title_permission_location">需要位置权限</string>
+    <string name="message_permission_location">此应用需要位置信息以共享您的位置。</string>
+    <string name="message_permission_location_settings">请在应用设置中手动启用位置权限。</string>
     <string name="open_settings">打开设置</string>
     <string name="cancel">取消</string>
     <string name="success_add_story">成功创建新故事！</string>

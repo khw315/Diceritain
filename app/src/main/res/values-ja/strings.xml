@@ -57,6 +57,9 @@
     <string name="title_permission_camera">カメラ権限が必要</string>
     <string name="message_permission_camera">写真撮影にカメラ権限が必要です。</string>
     <string name="message_permission_camera_settings">設定でカメラ権限を有効にしてください。</string>
+    <string name="title_permission_location">位置情報の許可が必要です</string>
+    <string name="message_permission_location">このアプリは位置情報へのアクセスが必要です。</string>
+    <string name="message_permission_location_settings">アプリ設定で位置情報の許可を有効にしてください。</string>
     <string name="open_settings">設定を開く</string>
     <string name="cancel">キャンセル</string>
     <string name="success_add_story">投稿しました！</string>

@@ -173,9 +173,7 @@ fun uploadImage(imageFile: File, description: String, lat: Double?, lon: Double?
                 emit(ResultState.Success(successResponse))
             }
         } catch (e: HttpException) {
-            val errorBody = e.response()?.errorBody()?.string()
-            val errorResponse = Gson().fromJson(errorBody, UploadStoryResponse::class.java)
-            emit(ResultState.Error(ErrorType.ApiError(errorResponse.message)))
+            emit(httpError(e, UploadStoryResponse::class.java) { it.message })
         } catch (e: Exception) {
             emit(ResultState.Error(ErrorType.ApiError(e.message!!)))
             emit(ResultState.Error(ErrorType.ResourceError(R.string.upload_failed)))

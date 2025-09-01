@@ -4,7 +4,7 @@ import android.content.Context
 import android.location.Address
 import android.location.Geocoder
 import android.os.Build
-import java.util.Locale
+import androidx.appcompat.app.AppCompatDelegate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
@@ -39,7 +39,8 @@ object GeocoderHelper {
         // Some devices might not ship with a Geocoder backend.
         if (!Geocoder.isPresent()) return null
 
-        val locale = Locale.getDefault()
+        val locale = AppCompatDelegate.getApplicationLocales().get(0)
+            ?: context.resources.configuration.locales[0]
         val result = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             // Newer Android versions expose a non-blocking API with callbacks.
             suspendCancellableCoroutine { cont ->

@@ -1,0 +1,4 @@
+<resources>
+    <item name="tag_spinner" type="id" />
+    <item name="tag_original_text" type="id" />
+</resources>

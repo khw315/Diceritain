@@ -15,7 +15,6 @@ import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
-import androidx.swiperefreshlayout.widget.CircularProgressDrawable
 import khw315.diceritain.R
 import khw315.diceritain.databinding.ActivityLoginBinding
 import khw315.diceritain.di.ViewModelFactory
@@ -24,10 +23,12 @@ import khw315.diceritain.ui.main.StoryActivity
 import khw315.diceritain.ui.settings.SettingsViewModel
 import khw315.diceritain.utils.ErrorType
 import khw315.diceritain.utils.MyEditText
+import khw315.diceritain.utils.Languages
 import khw315.diceritain.utils.ResultState
 import khw315.diceritain.utils.Validators
 import khw315.diceritain.utils.firstMessage
 import khw315.diceritain.utils.applySystemBarsPadding
+import khw315.diceritain.utils.setLoading
 
 class LoginActivity : AppCompatActivity() {
 
@@ -35,10 +36,6 @@ class LoginActivity : AppCompatActivity() {
     private val viewModel by viewModels<LoginViewModel> { ViewModelFactory.getInstance(this) }
     private val settingsViewModel by viewModels<SettingsViewModel> { ViewModelFactory.getInstance(this) }
     private val emailPattern = MyEditText.EMAIL_PATTERN
-
-    // State needed to display a loading spinner on the login button
-    private var originalLoginText: CharSequence? = null
-    private var loginSpinner: CircularProgressDrawable? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -196,30 +193,7 @@ class LoginActivity : AppCompatActivity() {
         // Use the button's spinner instead of the full-page progress bar
         progressBar.isVisible = false
 
-        if (isLoading) {
-            if (originalLoginText == null) originalLoginText = loginButton.text
-            if (loginSpinner == null) {
-                loginSpinner = CircularProgressDrawable(this@LoginActivity).apply {
-                    strokeWidth = 4f
-                    centerRadius = 14f
-                    setColorSchemeColors(loginButton.currentTextColor)
-                    start()
-                }
-            } else {
-                loginSpinner?.start()
-            }
-
-            // Position the spinner at the start to support RTL layouts
-            loginButton.setCompoundDrawablesRelativeWithIntrinsicBounds(loginSpinner, null, null, null)
-            loginButton.compoundDrawablePadding = (8 * resources.displayMetrics.density).toInt()
-            loginButton.text = getString(R.string.logging_you_in)
-        } else {
-            loginSpinner?.stop()
-            loginButton.setCompoundDrawablesRelativeWithIntrinsicBounds(null, null, null, null)
-            loginButton.text = originalLoginText ?: getString(R.string.login)
-        }
-
-        loginButton.isEnabled = !isLoading
+        loginButton.setLoading(isLoading, getString(R.string.logging_you_in))
         edLoginEmail.isEnabled = !isLoading
         edLoginPassword.isEnabled = !isLoading
     }
@@ -228,14 +202,8 @@ class LoginActivity : AppCompatActivity() {
         Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
 
     private fun showLanguageDialog() {
-        val items = listOf(
-            "English" to "en",
-            "Bahasa Indonesia" to "id",
-            "한국어" to "ko",
-            "日本語" to "ja",
-            "中文(简体)" to "zh",
-        )
-        val names = items.map { it.first }.toTypedArray()
+        val items = Languages.options
+        val names = Languages.names()
 
         AlertDialog.Builder(this)
             .setTitle(R.string.choose_language)

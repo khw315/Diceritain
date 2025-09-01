@@ -14,7 +14,6 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import androidx.core.view.isVisible
-import androidx.swiperefreshlayout.widget.CircularProgressDrawable
 import khw315.diceritain.R
 import khw315.diceritain.databinding.ActivityRegisterBinding
 import khw315.diceritain.di.ViewModelFactory
@@ -22,10 +21,12 @@ import khw315.diceritain.ui.auth.login.LoginActivity
 import khw315.diceritain.ui.settings.SettingsViewModel
 import khw315.diceritain.utils.ErrorType
 import khw315.diceritain.utils.MyEditText
+import khw315.diceritain.utils.Languages
 import khw315.diceritain.utils.ResultState
 import khw315.diceritain.utils.Validators
 import khw315.diceritain.utils.firstMessage
 import khw315.diceritain.utils.applySystemBarsPadding
+import khw315.diceritain.utils.setLoading
 
 class RegisterActivity : AppCompatActivity() {
 
@@ -36,8 +37,6 @@ class RegisterActivity : AppCompatActivity() {
     private val settingsViewModel by viewModels<SettingsViewModel> { ViewModelFactory.getInstance(this) }
     private lateinit var nameValueForDialog: String
     private val emailPattern = MyEditText.EMAIL_PATTERN
-    private var originalSignupText: CharSequence? = null
-    private var signupSpinner: CircularProgressDrawable? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -190,42 +189,15 @@ class RegisterActivity : AppCompatActivity() {
     private fun setLoading(isLoading: Boolean) = with(binding) {
         progressBar.isVisible = false
 
-        if (isLoading) {
-            if (originalSignupText == null) originalSignupText = signupButton.text
-            if (signupSpinner == null) {
-                signupSpinner = CircularProgressDrawable(this@RegisterActivity).apply {
-                    strokeWidth = 4f
-                    centerRadius = 14f
-                    setColorSchemeColors(signupButton.currentTextColor)
-                    start()
-                }
-            } else {
-                signupSpinner?.start()
-            }
-            signupButton.setCompoundDrawablesRelativeWithIntrinsicBounds(signupSpinner, null, null, null)
-            signupButton.compoundDrawablePadding = (8 * resources.displayMetrics.density).toInt()
-            signupButton.text = getString(R.string.creating_account)
-        } else {
-            signupSpinner?.stop()
-            signupButton.setCompoundDrawablesRelativeWithIntrinsicBounds(null, null, null, null)
-            signupButton.text = originalSignupText ?: getString(R.string.signup)
-        }
-
-        signupButton.isEnabled = !isLoading
+        signupButton.setLoading(isLoading, getString(R.string.creating_account))
         edRegisterName.isEnabled = !isLoading
         edRegisterEmail.isEnabled = !isLoading
         edRegisterPassword.isEnabled = !isLoading
     }
 
     private fun showLanguageDialog() {
-        val items = listOf(
-            "English" to "en",
-            "Bahasa Indonesia" to "id",
-            "한국어" to "ko",
-            "日本語" to "ja",
-            "中文(简体)" to "zh",
-        )
-        val names = items.map { it.first }.toTypedArray()
+        val items = Languages.options
+        val names = Languages.names()
 
         AlertDialog.Builder(this)
             .setTitle(R.string.choose_language)

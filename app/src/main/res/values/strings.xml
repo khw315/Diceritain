@@ -57,6 +57,9 @@
     <string name="title_permission_camera">Camera Permission Required</string>
     <string name="message_permission_camera">This app needs camera access to take photos.</string>
     <string name="message_permission_camera_settings">Please enable camera permission manually in the app settings.</string>
+    <string name="title_permission_location">Location Permission Required</string>
+    <string name="message_permission_location">This app needs location access to share your location.</string>
+    <string name="message_permission_location_settings">Please enable location permission manually in the app settings.</string>
     <string name="open_settings">Open Settings</string>
     <string name="cancel">Cancel</string>
     <string name="success_add_story">Successfully created a new story!</string>

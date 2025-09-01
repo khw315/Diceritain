@@ -16,6 +16,7 @@ import khw315.diceritain.R
 import khw315.diceritain.databinding.ActivitySettingsBinding
 import khw315.diceritain.di.ViewModelFactory
 import khw315.diceritain.ui.auth.login.LoginActivity
+import khw315.diceritain.utils.Languages
 import khw315.diceritain.utils.applySystemBarsPadding
 
 class SettingsActivity : AppCompatActivity() {
@@ -94,15 +95,8 @@ class SettingsActivity : AppCompatActivity() {
     }
 
     private fun showLanguageDialog() {
-        // Human-readable names paired with their BCP-47 codes
-        val items = listOf(
-            "English" to "en",
-            "Bahasa Indonesia" to "id",
-            "한국어" to "ko",
-            "日本語" to "ja",
-            "中文(简体)" to "zh",
-        )
-        val names = items.map { it.first }.toTypedArray()
+        val items = Languages.options
+        val names = Languages.names()
 
         AlertDialog.Builder(this)
             .setTitle(R.string.choose_language)
